@@ -2,16 +2,25 @@
 
 > Aplikasi web **frontend** yang mensimulasikan pembayaran tagihan rutin (Listrik PLN, PDAM, Internet, Seminar/Event), **cicilan biaya kuliah/SPP**, serta pengisian **pulsa & paket data**. Berjalan sepenuhnya di sisi klien: tanpa backend, dan data disimpan di `localStorage`.
 
-**Tugas:** Frontend Development (View Layer) · Project UAS
-**Nama / NIM:** _isi nama & NIM Anda_
-**Link demo:** _isi jika di-deploy (GitHub Pages / Netlify)_
-**Video tutorial (YouTube):** _isi link video ≤ 5 menit_
+| | |
+|---|---|
+| **Tugas** | Pemrograman Web 2 — Frontend Development (View Layer) · Project UAS |
+| **Nama** | Abdul Rachman |
+| **NIM** | 211011402097 |
+| **Fokus tampilan** | Desktop (NIM ganjil), tetap responsif di tablet & mobile |
+| **Link demo** | https://omangs007.github.io/PemrogramanWeb2-ProjectUAS-AplikasiWebPembayaran-Lunasin/ |
+| **Repository** | https://github.com/omangs007/PemrogramanWeb2-ProjectUAS-AplikasiWebPembayaran-Lunasin |
+| **Video tutorial (YouTube)** | _isi link video ≤ 5 menit_ |
 
 > ⚠️ Semua transaksi hanya **simulasi**. Tidak ada uang sungguhan, dan nomor VA/QRIS tidak dapat dipakai untuk membayar.
 
 ---
 
 ## Cara Menjalankan
+
+**Cara tercepat:** buka [link demo GitHub Pages](https://omangs007.github.io/PemrogramanWeb2-ProjectUAS-AplikasiWebPembayaran-Lunasin/).
+
+Atau jalankan secara lokal:
 
 1. Unduh / clone folder proyek ini.
 2. **Buka `index.html` langsung di browser** (Chrome, Edge, Firefox). Tidak perlu instalasi atau server.
